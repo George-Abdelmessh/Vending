@@ -1,0 +1,102 @@
+{
+  "schema": "apk-fingerprint/1",
+  "generated": "2026-12-05",
+  "input": {
+    "path": "input/SmartVending_V1.03_2026.04.03.apk",
+    "sha256": "c82a573186d73f6f9547e96cb1625fc4791e8628464ffa4454c5091bff70acd1",
+    "size_bytes": 11093222
+  },
+  "identity": {
+    "package": "com.chinavem.zfcloud",
+    "label_default": "自动售货机",
+    "label_en": "SmartVending",
+    "version_name": "1.03",
+    "version_code": 1,
+    "code_namespace": "com.mdl668.shop",
+    "application_class": "com.stub.StubApp",
+    "launcher_activity": "com.mdl668.shop.activity.LoadingActivity"
+  },
+  "sdk": { "min": 15, "target": 33, "compile": 33, "agp": "7.3.0-rc01" },
+  "abis": ["arm64-v8a", "armeabi-v7a", "armeabi", "x86", "x86_64"],
+  "dex": {
+    "count": 1,
+    "files": [{
+      "name": "classes.dex",
+      "size_bytes": 4545224,
+      "class_defs": 4,
+      "string_ids": 312,
+      "method_ids": 177,
+      "declared_structure_end": 15504,
+      "opaque_appended_bytes": 4529720,
+      "opaque_fraction": 0.997
+    }]
+  },
+  "framework": {
+    "verdict": "Native Android shell (Java/Kotlin) hosting a WebView UI",
+    "kotlin": "inferred",
+    "webview_primary_ui": "confirmed",
+    "web_assets_bundled": false,
+    "cross_platform": "none"
+  },
+  "protection": {
+    "packer": "Qihoo 360 Jiagu",
+    "evidence": ["assets/libjiagu.so", "assets/libjiagu_a64.so", "assets/libjiagu_x64.so", "assets/libjiagu_x86.so", "assets/.jgapp", "com.stub.StubApp", "com.tianyu.util.*"],
+    "static_code_recovery": "blocked",
+    "name_obfuscation": "unknown (payload unreadable)",
+    "resource_path_shortening": true
+  },
+  "native_libraries": {
+    "lib": ["libzbarjni.so", "libiconv.so"],
+    "assets": ["libjiagu.so", "libjiagu_a64.so", "libjiagu_x64.so", "libjiagu_x86.so"],
+    "referenced_missing": ["libjgdtc.so"],
+    "hardware_io_libraries": []
+  },
+  "sdks": [
+    { "name": "AndroidX", "version": "various", "status": "confirmed" },
+    { "name": "Material Components", "version": "1.0.0-rc01", "status": "confirmed" },
+    { "name": "kotlinx-coroutines", "version": "1.6.1", "status": "confirmed" },
+    { "name": "OkHttp", "version": null, "status": "confirmed-presence" },
+    { "name": "Apache HttpCore", "version": "4.4.4", "status": "confirmed" },
+    { "name": "Alibaba fastjson", "version": null, "status": "confirmed-presence" },
+    { "name": "BGAQRCode ZBarView", "version": null, "status": "confirmed" },
+    { "name": "ZBar (native)", "version": null, "status": "confirmed" },
+    { "name": "EasyPermissions", "version": null, "status": "confirmed" },
+    { "name": "WeChat OpenSDK", "version": null, "status": "inferred" },
+    { "name": "Qihoo 360 Jiagu", "version": null, "status": "confirmed" }
+  ],
+  "http_stack": ["OkHttp", "Apache HttpCore", "WebView", "socket (SocketService, protocol unknown)"],
+  "endpoints": "unknown (encrypted code; none in resources)",
+  "permission_categories": {
+    "network": ["INTERNET", "ACCESS_NETWORK_STATE", "ACCESS_WIFI_STATE", "CHANGE_WIFI_STATE", "ACCESS_BACKGROUND_NETWORK", "BACKGROUND_NETWORK_ACCESS"],
+    "storage": ["READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE", "MANAGE_EXTERNAL_STORAGE"],
+    "identity": ["READ_PHONE_STATE"],
+    "location": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
+    "camera": ["CAMERA", "FLASHLIGHT"],
+    "background": ["RECEIVE_BOOT_COMPLETED", "WAKE_LOCK", "FOREGROUND_SERVICE", "FOREGROUND_SERVICE_DATA_SYNC", "USE_EXACT_ALARM", "RECEIVE_USER_PRESENT"],
+    "system_control": ["WRITE_SETTINGS", "KILL_BACKGROUND_PROCESSES", "RESTART_PACKAGES", "GET_TASKS", "BROADCAST_STICKY"],
+    "install": ["REQUEST_INSTALL_PACKAGES"],
+    "connectivity": ["BLUETOOTH"],
+    "notifications": ["POST_NOTIFICATIONS", "VIBRATE"],
+    "app_defined": ["com.chinavem.zfcloud.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"],
+    "misdeclared_as_uses_feature": ["android.permission.WRITE_SECURE_SETTINGS", "android.permission.READ_PRIVILEGED_PHONE_STATE"]
+  },
+  "signing": {
+    "schemes": ["v1", "v2"],
+    "v1_signer_file": "META-INF/____.SF",
+    "subject": "CN=<redacted individual>, OU=Changzhou JinTeng Software Co Ltd, O=Changzhou JinTeng Software Co Ltd, L=ChangZhou, ST=JiangSu, C=CN",
+    "self_signed": true,
+    "key": "RSA 2048",
+    "signature_algorithm": "SHA256withRSA",
+    "serial": "55b50cec",
+    "valid_from": "2017-08-06",
+    "valid_until": "2067-07-25",
+    "cert_sha256": "9A:98:F2:82:DB:AC:53:9D:7B:7C:FF:25:7F:5B:27:AB:9A:B0:F0:53:A6:B5:1A:EE:EE:B6:92:C9:33:91:70:EE"
+  },
+  "network_security_config": { "file": "res/xml/network_config.xml", "base_cleartext_permitted": true, "pinning": "none declared" },
+  "resources": {
+    "res_entries": 513,
+    "decoded_dirs": 185,
+    "string_locales": 87,
+    "app_layouts": ["activity_index", "activity_loading", "activity_scanqrcode", "dialog_download", "dialog_loading", "dialog_request_permission"]
+  }
+}

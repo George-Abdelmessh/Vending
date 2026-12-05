@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <WebView android:id="@id/webView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/helpBtn" android:background="@drawable/help" android:visibility="gone" android:layout_width="@dimen/dp_30" android:layout_height="@dimen/dp_30" android:layout_marginRight="@dimen/dp_15" android:layout_marginBottom="@dimen/dp_40" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+</RelativeLayout>

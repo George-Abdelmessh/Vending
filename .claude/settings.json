@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "extraKnownMarketplaces": {
+    "android-reverse-engineering-skill": {
+      "source": {
+        "source": "directory",
+        "path": "/Users/jo/tool-review/android-reverse-engineering-skill"
+      },
+      "autoUpdate": false
+    }
+  },
+  "enabledPlugins": {
+    "android-reverse-engineering@android-reverse-engineering-skill": true
+  },
+  "env": {
+    "JADX_CONFIG_DIR": "/Users/jo/Desktop/app/.jadx/config",
+    "JADX_CACHE_DIR": "/Users/jo/Desktop/app/.jadx/cache",
+    "JADX_OPTS": "-Djava.io.tmpdir=/Users/jo/Desktop/app/.jadx/tmp"
+  },
+  "permissions": {
+    "disableBypassPermissionsMode": "disable",
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.gnupg/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.azure/**)",
+      "Read(~/.config/gcloud/**)",
+      "Read(~/.kube/**)",
+      "Read(~/.docker/config.json)",
+      "Read(~/.netrc)",
+      "Read(~/.npmrc)",
+      "Read(~/.pypirc)",
+      "Read(~/.git-credentials)",
+      "Read(~/.config/gh/**)",
+      "Read(~/Library/Keychains/**)",
+      "Read(~/.android/*.keystore)",
+      "Read(~/.android/adbkey)",
+      "Read(**/*.jks)",
+      "Read(**/*.keystore)",
+      "Read(**/*.p12)",
+      "Read(**/*.pfx)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Read(**/key.properties)",
+      "Read(**/keystore.properties)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Edit(~/.ssh/**)",
+      "Edit(~/.zshrc)",
+      "Edit(~/.zprofile)",
+      "Edit(~/.bashrc)",
+      "Edit(~/.bash_profile)",
+      "Edit(~/.profile)",
+      "Edit(~/.gradle/**)",
+      "Edit(~/.jenv/**)",
+      "Edit(~/development/flutter/**)",
+      "Edit(~/Library/Android/sdk/**)",
+      "Edit(~/tool-review/**)",
+      "Edit(~/.claude/settings.json)",
+      "Bash(claude plugin update *)",
+      "Bash(claude plugin marketplace update *)"
+    ],
+    "ask": [
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(scp *)",
+      "Bash(sftp *)",
+      "Bash(ssh *)",
+      "Bash(rsync *)",
+      "Bash(nc *)",
+      "Bash(ncat *)",
+      "Bash(ftp *)",
+      "Bash(gh *)",
+      "Bash(git push *)",
+      "Bash(git remote *)",
+      "Bash(adb install *)",
+      "Bash(adb push *)",
+      "Bash(adb shell *)",
+      "Bash(adb uninstall *)",
+      "Bash(apksigner *)",
+      "Bash(jarsigner *)",
+      "Bash(zipalign *)",
+      "Bash(apktool b *)",
+      "Bash(apktool build *)",
+      "Bash(brew *)",
+      "Bash(pip *)",
+      "Bash(npm *)",
+      "Bash(claude plugin *)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": false,
+    "network": {
+      "deniedDomains": [
+        "pastebin.com",
+        "*.pastebin.com",
+        "transfer.sh",
+        "file.io",
+        "0x0.st",
+        "paste.ee",
+        "hastebin.com",
+        "*.ngrok.io",
+        "*.ngrok-free.app",
+        "webhook.site",
+        "requestbin.net",
+        "gist.githubusercontent.com",
+        "www.virustotal.com",
+        "virustotal.com"
+      ]
+    },
+    "filesystem": {
+      "denyRead": [
+        "~/.ssh",
+        "~/.gnupg",
+        "~/.aws",
+        "~/.azure",
+        "~/.config/gcloud",
+        "~/.kube",
+        "~/.git-credentials",
+        "~/.netrc",
+        "~/Library/Keychains"
+      ]
+    }
+  }
+}

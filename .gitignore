@@ -1,0 +1,112 @@
+# =====================================================================
+# Vending-machine payment-gateway integration workspace
+# Goal: never commit proprietary vendor binaries, decompiled vendor code,
+# credentials, keys, or sensitive logs.
+# =====================================================================
+
+# --- Android packages (proprietary vendor binaries) ---
+*.apk
+*.xapk
+*.apks
+*.apkm
+*.aab
+*.aar
+*.dex
+*.odex
+*.oat
+*.vdex
+*.obb
+*.idsig
+
+# --- Input / decompiled / extracted proprietary material ---
+input/*
+!input/.gitkeep
+decompiled/*
+!decompiled/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+*-decompiled/
+jadx-out/
+apktool-out/
+smali/
+smali_classes*/
+*.jar
+*.class
+
+# --- Analysis scratch / temp ---
+analysis/tmp/
+analysis/**/*.tmp
+*.tmp
+*.swp
+*.bak
+*.orig
+tmp/
+temp/
+.cache/
+
+# --- Environment files ---
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+
+# --- Private keys, certificates, keystores ---
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.der
+*.crt
+*.cer
+*.csr
+*.jks
+*.keystore
+*.bks
+keystore.properties
+key.properties
+signing.properties
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.gpg
+*.asc
+
+# --- Payment / merchant credentials ---
+*merchant*credential*
+*merchant*secret*
+*payment*credential*
+*gateway*secret*
+*terminal*key*
+credentials.json
+credentials.*.json
+secrets.json
+secrets.*
+*.secret
+service-account*.json
+google-services.json
+GoogleService-Info.plist
+
+# --- Sensitive logs & captures ---
+*.log
+logs/
+logcat*.txt
+*.pcap
+*.pcapng
+*.har
+*.hprof
+bugreport*.zip
+tombstone*
+
+# --- Local tool / IDE / OS state ---
+.DS_Store
+.idea/
+*.iml
+.vscode/
+local.properties
+.gradle/
+build/
+.dart_tool/
+.claude/settings.local.json
+.jadx/

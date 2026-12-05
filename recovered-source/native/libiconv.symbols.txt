@@ -1,0 +1,5 @@
+# libiconv.so — open-source GNU libiconv (character-set conversion).
+# Dependency of ZBar. No JNI exports; standard libiconv_* C symbols.
+# Exported (arm64): libiconv, libiconv_open, libiconv_open_into, libiconv_close,
+#   libiconvctl, libiconvlist, iconv_canonicalize, locale_charset, _libiconv_version.
+# Not application business logic. Not analyzed further.

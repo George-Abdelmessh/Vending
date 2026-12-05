@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/parent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:id="@id/wanyuan_bg_set" android:background="@drawable/shape_white" android:layout_width="@dimen/dp_90" android:layout_height="@dimen/dp_100">
+        <ProgressBar android:layout_gravity="center" android:id="@id/loading" android:visibility="visible" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_60" android:layout_marginTop="@dimen/dp_10" android:indeterminateDrawable="@drawable/progress_download" android:indeterminateDuration="2000" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/sp_7" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/progressText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/loading" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/sp_7" android:textColor="@color/colorPrimary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_6" android:text="@string/download_in_progress" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

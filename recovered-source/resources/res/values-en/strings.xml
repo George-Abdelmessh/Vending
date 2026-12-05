@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="all_files_access_permission">Whether to enable file access permission</string>
+    <string name="app_name">SmartVending</string>
+    <string name="background_perms_cancel_btn">Later</string>
+    <string name="background_perms_promit">"To keep your device connection stable when the app is in the background, locked, or closed,
+ please enable these permissions in Settings:
+ ✅ Allow background activity
+ ✅ Allow background network access
+ ✅ Do not optimize battery usage
+ ✅ Auto launch（Enable）
+
+ This will prevent disconnection without extra battery or data consumption."</string>
+    <string name="background_perms_sure_btn">Go to Settings</string>
+    <string name="background_perms_title">Background Permission Required</string>
+    <string name="background_service_run_normal">The background services are functioning normally</string>
+    <string name="background_service_running">The service is running</string>
+    <string name="cancel">Cancel</string>
+    <string name="check_new_version">If a new version is detected, whether the upgrade starts</string>
+    <string name="download_in_progress">Please do not leave the page while downloading</string>
+    <string name="notice_perms">Get notification permissions</string>
+    <string name="press_exit">Press the exit program again</string>
+    <string name="storage_permission">Get storage permissions</string>
+    <string name="sure">Sure</string>
+</resources>
